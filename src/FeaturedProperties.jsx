@@ -4,16 +4,16 @@ import img3 from "./images/room3.png";
 import img4 from "./images/room4.png";
 import img5 from "./images/room5.png";
 import img6 from "./images/room6.png";
-
+ 
 export default function Products() {
     const button="See All Listing >"
     const img = [img1,img2,img3,img4,img5,img6]
    const properties = [{
-    title: "Luxury Family Home",
+    title: "Luxury Family Home",   
     address: '1800-1818 79th St',
     price: '$395  ,000'
-  },
-  {
+  },   
+  {  
     title: 'Skyper Pool Apartment',
     address: "1020 Bloomingdale Ave",
     price: "$280,000"
@@ -86,9 +86,7 @@ export default function Products() {
             .large-container {
                display: flex;
                 flex-wrap: wrap;
-                justify-content: center;
-                display: grid;
-                grid-template-columns: repeat(3, minmax(0, 1fr));
+                justify-content: space-around;
                 gap: 10px;
                 width: 95%;
                 margin-left:30px;
@@ -96,8 +94,6 @@ export default function Products() {
 
             .small-container {
                 min-width: 0;
-                display: flex;
-                flex-direction: column;
                 position:relative;
             }
 
@@ -111,7 +107,7 @@ export default function Products() {
                position: absolute;
                 bottom: 15px;
                 left: 5%;
-                width: 80%;
+                width: fit-content;
                 background: white;
                 padding: 20px;
                 border-radius: 15px;

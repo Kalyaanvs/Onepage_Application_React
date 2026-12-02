@@ -42,14 +42,15 @@ export default function WorkWithUs(){
         
         .workwithus{
           display: flex;
+          flex-wrap:wrap;
           justify-content: space-around;
-          gap:20px;
+          gap:5px;
           text-align:center;
           
         }
           .workcontent{
-            padding:20px;
-            flex: 1;
+            padding:10px;
+            width:300px;
           }
           .work-title{
              font-size:23px;
