@@ -15,7 +15,7 @@ function App()
      <Swipper/>
      <FindPerfectHome/>
      <Review/>
-     <Footer/>
+     {/* <Footer/> */}
   </>
   )
 }
