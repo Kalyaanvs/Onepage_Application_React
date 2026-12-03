@@ -75,7 +75,7 @@ export default function WorkWithUs(){
         }
     `}
 </style>
-       <div className ="container">
+       <div className ="container" id="about">
        
            <div className="heading-container">
                 <h1>Why You Should Work With Us</h1>

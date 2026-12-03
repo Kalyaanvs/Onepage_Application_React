@@ -82,7 +82,7 @@ export default function Header() {
                 }
             `}</style>
 
-            <div className="hero-container">
+            <div className="hero-container" id="home">
                 <img 
                     src={BGImage}
                     alt="Home background"
