@@ -5,7 +5,7 @@ import X from "./images/x.png";
 import LinkedIn from "./images/linkedin.png";
 export default function Footer() {
     return (
-        <div style={{ backgroundColor: "#1E4C45", color: "white" }}>
+        <div id="contact" style={{ backgroundColor: "#1E4C45", color: "white" }}>
             <div className="container">
                 <div className="d-flex flex-column flex-md-row justify-content-between align-items-center py-4">
                     <div className="d-flex align-items-center gap-2 mb-3 mb-md-0">

@@ -88,28 +88,27 @@ export default function Products() {
                 flex-wrap: wrap;
                 justify-content: space-around;
                 gap: 10px;
-                width: 95%;
-                margin-left:30px;
+                width: 100%;
+                // margin-left:30px;
             }
 
             .small-container {
-                min-width: 0;
+                max-width:300px ;
                 position:relative;
             }
 
             .img-property {
                 width: 100%;
                 height: 350px;
-                object-fit: cover;
                 border-radius: 10px;
             }        
-            .property-img-deteils{
+            .property-img-details{
                position: absolute;
-                bottom: 15px;
-                left: 5%;
+                bottom: 12px;
+                left: 14px;
                 width: fit-content;
                 background: white;
-                padding: 20px;
+                padding: 10px;
                 border-radius: 15px;
                 z-index: 1;
 
@@ -136,7 +135,7 @@ export default function Products() {
  
     
     `}</style>
-            <div className="container-properties">
+            <div className="container-properties" id="properties">
                 <div className="properties-des">
                     <h2>Featured Properties</h2>
                     <h3>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</h3>
@@ -151,8 +150,8 @@ export default function Products() {
                         properties.map((data,index)=> 
                         <div key={index} className="small-container">
                             <img src={img[index]} alt="img" className="img-property"/>
-                            <div className="property-img-deteils">
-                                <p style={{fontSize:"20px",}}>{data.title}</p>
+                            <div className="property-img-details">
+                                <p style={{fontSize:"18px",}}>{data.title}</p>
                                 <p style={{color:"gray"}}>{data.address}</p>
                                 <p style={{color:"red",display:"inline"}}>{data.price}                                </p>
 
